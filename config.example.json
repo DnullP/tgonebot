@@ -1,0 +1,28 @@
+{
+    "telegram": {
+        "proxy": ""
+    },
+    "onebot": {
+        "heartbeat": {
+            "enabled": true,
+            "interval": 5000
+        },
+        "comm": {
+            "http": [
+                {
+                    "host": "127.0.0.1",
+                    "port": 8080,
+                    "event_enabled": true,
+                    "event_buffer_size": 0
+                }
+            ],
+            "ws": [
+                {
+                    "host": "127.0.0.1",
+                    "port": 8081
+                }
+            ]
+        }
+    },
+    "log_level": "info"
+}

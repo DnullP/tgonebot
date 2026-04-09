@@ -1,0 +1,15 @@
+.git
+.gitignore
+.github
+.vscode
+.idea
+*.md
+*.log
+tg-onebot
+tg-onebot-new
+run.sh
+tools/
+docs/
+examples/
+.DS_Store
+.env
